@@ -1,0 +1,11 @@
+{
+  "name": "n8n-prd-skill",
+  "version": "1.0.0",
+  "description": "Generate structured PRD documents for n8n automation workflows before building them with Claude Code + n8n-mcp",
+  "author": {
+    "name": "Alex Sprogis",
+    "url": "https://youtube.com/@alexsprogis"
+  },
+  "license": "MIT",
+  "keywords": ["n8n", "prd", "automation", "workflow", "requirements", "planning"]
+}

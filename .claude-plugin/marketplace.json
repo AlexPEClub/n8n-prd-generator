@@ -1,0 +1,23 @@
+{
+  "name": "n8n-prd-skill",
+  "description": "PRD Generator for n8n automation workflows",
+  "owner": {
+    "name": "Alex Sprogis",
+    "url": "https://youtube.com/@alexsprogis"
+  },
+  "plugins": [
+    {
+      "name": "n8n-prd-skill",
+      "source": "./",
+      "description": "Generate structured PRD documents for n8n automation workflows. Captures trigger, data flow, services, credentials, error handling and edge cases in a standardized format optimized for building with n8n-mcp.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Alex Sprogis",
+        "url": "https://youtube.com/@alexsprogis"
+      },
+      "category": "automation",
+      "keywords": ["n8n", "prd", "automation", "workflow", "requirements", "planning"],
+      "license": "MIT"
+    }
+  ]
+}
